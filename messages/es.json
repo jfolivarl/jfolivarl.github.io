@@ -176,6 +176,18 @@
 	"proj_engb1_d2": "18 bloques estructurados de ejercicios con validación inmediata",
 	"proj_engb1_d3": "Índice interactivo de 100 verbos con recurso visual y audio",
 
+	"proj_geo_title": "Geomarketing · Agencias de viajes en Zaragoza",
+	"proj_geo_short": "Geomarketing",
+	"proj_geo_domain": "Análisis espacial",
+	"proj_geo_scope": "Zaragoza · 198 teselas · 107 agencias · 7 fuentes oficiales",
+	"proj_geo_summary": "Estudio de localización con visor cartográfico propio: demanda de viajes por teselas hexagonales a partir del padrón y la renta por sección censal, competencia geocodificada y modelos de máxima cobertura y de Huff para decidir dónde abrir y qué vender en cada barrio.",
+	"proj_geo_d1": "Flujo de datos automático y mensual en GitHub Actions: padrón, renta del INE, registro de agencias geocodificado con CartoCiudad, OpenStreetMap y red de calles",
+	"proj_geo_d2": "Modelos espaciales en el navegador: segmentación k-means, puntos calientes Getis-Ord Gi*, máxima cobertura y Huff por producto con tiempo a pie y en transporte público",
+	"proj_geo_d3": "Visor Leaflet responsive con conclusión «¿Dónde abrir?» por facturación potencial, memoria en tarjetas y mapa conceptual de la metodología",
+	"proj_geo_tag_spatial": "Análisis espacial",
+	"stage_geo_open": "Abrir aquí",
+	"stage_geo_alt": "Alternativa",
+
 	"contact_title": "Contacto",
 	"contact_lead": "Abierto a oportunidades y colaboraciones en plataformas de datos, catálogos y metadatos abiertos, soluciones GIS modernas e ingeniería web asistida por IA.",
 	"contact_copy_email": "Copiar correo",

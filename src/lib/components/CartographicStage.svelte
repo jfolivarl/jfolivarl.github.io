@@ -166,6 +166,26 @@
 		{ name: 'Castellón', country: 'ES', nx: 0.31, ny: 0.74, lat: 39.986, lon: -0.051 }
 	];
 
+
+	/* Geomarketing: teselas hexagonales reales del núcleo de Zaragoza (x, y normalizados; clase 0-4 de facturación potencial),
+	   agencias existentes y las tres ubicaciones propuestas del estudio */
+	const geoAspect = 1.245;
+	const geoHexR = 0.0365;
+	const geoCells: [number, number, number][] = [[0.611,0.5,3],[0.674,0.5,3],[0.642,0.568,4],[0.516,0.432,4],[0.547,0.5,3],[0.579,0.432,2],[0.579,0.568,4],[0.706,0.568,4],[0.769,0.568,2],[0.737,0.5,3],[0.674,0.636,4],[0.737,0.636,3],[0.706,0.705,3],[0.611,0.636,4],[0.547,0.636,4],[0.642,0.705,4],[0.516,0.568,4],[0.484,0.5,4],[0.453,0.568,4],[0.421,0.5,4],[0.389,0.568,4],[0.484,0.636,3],[0.516,0.705,4],[0.579,0.705,4],[0.547,0.773,3],[0.516,0.841,0],[0.611,0.773,3],[0.642,0.841,3],[0.674,0.773,2],[0.579,0.841,1],[0.737,0.773,0],[0.358,0.5,4],[0.326,0.432,1],[0.389,0.432,1],[0.642,0.159,3],[0.674,0.091,1],[0.611,0.091,2],[0.642,0.295,3],[0.674,0.227,3],[0.611,0.227,2],[0.611,0.364,3],[0.674,0.364,2],[0.453,0.432,4],[0.484,0.364,1],[0.516,0.295,3],[0.579,0.295,4],[0.484,0.227,1],[0.547,0.227,3],[0.547,0.364,4],[0.642,0.432,3],[0.706,0.432,4],[0.769,0.432,3],[0.8,0.5,1],[0.737,0.364,2],[0.8,0.364,1],[0.832,0.295,1],[0.864,0.364,0],[0.326,0.568,3],[0.294,0.5,2],[0.199,0.432,2],[0.263,0.432,3],[0.231,0.5,2],[0.263,0.568,2],[0.168,0.636,1],[0.263,0.705,2],[0.231,0.636,2],[0.294,0.636,2],[0.326,0.705,1],[0.421,0.773,3],[0.358,0.636,4],[0.389,0.705,3],[0.389,0.841,2],[0.358,0.773,1],[0.484,0.091,0],[0.453,0.023,0],[0.547,0.091,0],[0.927,0.364,2],[0.959,0.295,2],[0.895,0.295,2],[0.99,0.364,2],[0.99,0.091,1],[0.959,0.159,1],[0.927,0.227,0],[0.959,0.023,0],[0.737,0.091,1],[0.706,0.023,0],[0.927,0.5,1],[0.99,0.5,0],[0.959,0.568,0],[0.99,0.636,0],[0.832,0.841,0],[0.358,0.909,3],[0.294,0.909,3],[0.263,0.841,4],[0.231,0.773,3],[0.326,0.977,0],[0.136,0.705,2],[0.294,0.773,2],[0.326,0.841,2],[0.199,0.841,1],[0.199,0.705,2],[0.168,0.773,2],[0.453,0.705,4],[0.421,0.636,4],[0.041,0.5,0],[0.832,0.977,0],[0.895,0.159,0],[0.706,0.159,0],[0.294,0.364,2],[0.674,0.909,4],[0.136,0.841,2],[0.041,0.773,0],[0.073,0.841,1],[0.105,0.909,1],[0.01,0.841,1],[0.421,0.909,1],[0.484,0.773,1],[0.706,0.977,0],[0.168,0.364,1],[0.01,0.159,0],[0.073,0.295,1],[0.136,0.295,0],[0.041,0.227,1],[0.105,0.227,0],[0.01,0.023,0],[0.168,0.091,0],[0.01,0.295,0]];
+	const geoAgencies: [number, number][] = [[0.601,0.535],[0.566,0.544],[0.575,0.599],[0.509,0.656],[0.418,0.455],[0.396,0.641],[0.246,0.434],[0.572,0.993],[0.73,0.574],[0.636,0.681],[0.645,0.623],[0.647,0.592],[0.594,0.59],[0.614,0.527],[0.498,0.676],[0.57,0.556],[0.585,0.507],[0.626,0.531],[0.601,0.582],[0.666,0.634],[0.557,0.6],[0.514,0.441],[0.577,0.552],[0.551,0.299],[0.537,0.315],[0.539,0.315],[0.537,0.312],[0.55,0.624],[0.456,0.676],[0.703,0.423],[0.394,0.608],[0.758,0.416],[0.466,0.519],[0.644,0.449],[0.356,0.583],[0.671,0.559],[0.596,0.607],[0.666,0.614],[0.641,0.544],[0.672,0.421],[0.361,0.613],[0.497,0.555],[0.633,0.512],[0.6,0.559],[0.265,0.377],[0.415,0.521],[0.668,0.233],[0.58,0.522],[0.601,0.712],[0.68,0.423],[0.521,0.581],[0.612,0.554],[0.512,0.613],[0.416,0.658],[0.61,0.519],[0.42,0.496],[0.654,0.548],[0.531,0.69],[0.919,0.359],[0.614,0.592],[0.264,0.783],[0.609,0.586],[0.746,0.602],[0.306,0.915],[0.527,0.461],[0.635,0.547],[0.656,0.53],[0.366,0.544],[0.358,0.859],[0.63,0.544],[0.609,0.48],[0.609,0.602],[0.521,0.608],[0.427,0.721],[0.641,0.806],[0.442,0.575],[0.166,0.743],[0.59,0.544],[0.587,0.681],[0.597,0.799],[0.503,0.683],[0.547,0.365],[0.525,0.604],[0.546,0.585],[0.565,0.597],[0.527,0.606],[0.46,0.5],[0.57,0.62],[0.506,0.557],[0.516,0.577],[0.574,0.654],[0.549,0.563],[0.385,0.532],[0.386,0.569],[0.397,0.623],[0.521,0.636],[0.627,0.532],[0.342,0.856],[0.686,0.649],[0.587,0.651],[0.605,0.549],[0.589,0.641],[0.573,0.751],[0.627,0.693]];
+	const geoSites = [
+		{ name: "Oliver - Valdefierro", nx: 0.294, ny: 0.636, lat: 41.642, lon: -0.927 },
+		{ name: "Actur - Rey Fernando", nx: 0.611, ny: 0.364, lat: 41.666, lon: -0.88 },
+		{ name: "Miralbueno", nx: 0.263, ny: 0.432, lat: 41.66, lon: -0.932 }
+	];
+	const geoFill = [
+		'rgba(20, 128, 138, 0.22)',
+		'rgba(20, 128, 138, 0.42)',
+		'rgba(79, 209, 220, 0.40)',
+		'rgba(214, 173, 85, 0.50)',
+		'rgba(235, 200, 116, 0.78)'
+	];
+
 	const searchProviders = [
 		m.stage_provider_flights({}, opts),
 		m.stage_provider_lodging({}, opts),
@@ -740,6 +760,93 @@
 			ctx.stroke();
 		}
 
+		function drawHex(elapsed: number) {
+			if (!ctx) return;
+			const t = reducedMotion ? 4 : elapsed * 0.001;
+			let mh = height * 0.9;
+			let mw = mh * geoAspect;
+			if (mw > width * 0.92) {
+				mw = width * 0.92;
+				mh = mw / geoAspect;
+			}
+			const ox = (width - mw) / 2;
+			const oy = (height - mh) / 2;
+			const R = geoHexR * mw;
+			const activeIdx = Math.floor((t / 3) % geoSites.length);
+			const active = geoSites[activeIdx];
+
+			if (elapsed - lastHudUpdate > 160 || !activeCoords) {
+				activeCoords = formatCoords(active.lat, active.lon);
+				activeFeature = `${activeIdx + 1} · ${activeIdx === 0 ? m.stage_geo_open({}, opts) : m.stage_geo_alt({}, opts)} · ${active.name}`;
+				lastHudUpdate = elapsed;
+			}
+
+			// Teselas: aparecen desde la ubicación 1 y se iluminan al pasar el puntero
+			const s0 = geoSites[0];
+			const reveal = reducedMotion ? 2 : Math.min(2, t * 0.7);
+			geoCells.forEach(([nx, ny, k]) => {
+				const d0 = Math.hypot(nx - s0.nx, (ny - s0.ny) / geoAspect);
+				const a = Math.max(0, Math.min(1, (reveal - d0 * 1.6) * 3));
+				if (a <= 0) return;
+				const cx = ox + nx * mw;
+				const cy = oy + ny * mh;
+				const hd = Math.hypot(hoverX * width - cx, hoverY * height - cy);
+				const near = smoothHover * Math.max(0, 1 - hd / 70);
+				ctx.globalAlpha = a;
+				ctx.beginPath();
+				for (let i = 0; i < 6; i++) {
+					const ang = (Math.PI / 180) * (60 * i - 30);
+					const px = cx + R * 0.94 * Math.cos(ang);
+					const py = cy + R * 0.94 * Math.sin(ang);
+					if (i === 0) ctx.moveTo(px, py);
+					else ctx.lineTo(px, py);
+				}
+				ctx.closePath();
+				ctx.fillStyle = geoFill[k];
+				ctx.fill();
+				ctx.strokeStyle = `rgba(241, 245, 249, ${0.1 + near * 0.5})`;
+				ctx.lineWidth = 0.8;
+				ctx.stroke();
+			});
+			ctx.globalAlpha = 1;
+
+			// Agencias existentes
+			ctx.fillStyle = 'rgba(79, 209, 220, 0.8)';
+			geoAgencies.forEach(([nx, ny]) => {
+				ctx.beginPath();
+				ctx.arc(ox + nx * mw, oy + ny * mh, 1.6, 0, Math.PI * 2);
+				ctx.fill();
+			});
+
+			// Ubicaciones propuestas: la activa con anillo dorado de área de influencia
+			geoSites.forEach((site, idx) => {
+				const x = ox + site.nx * mw;
+				const y = oy + site.ny * mh;
+				const isActive = idx === activeIdx;
+				if (isActive) {
+					const pulse = reducedMotion ? 0 : (Math.sin(t * 2.4) + 1) / 2;
+					ctx.strokeStyle = `rgba(235, 200, 116, ${0.5 + pulse * 0.3})`;
+					ctx.lineWidth = 1.4;
+					ctx.setLineDash([4, 4]);
+					ctx.beginPath();
+					ctx.arc(x, y, R * 1.9 + pulse * 3, 0, Math.PI * 2);
+					ctx.stroke();
+					ctx.setLineDash([]);
+				}
+				ctx.fillStyle = isActive ? '#ebc874' : 'rgba(241, 245, 249, 0.92)';
+				ctx.beginPath();
+				ctx.arc(x, y, isActive ? 7 : 5.5, 0, Math.PI * 2);
+				ctx.fill();
+				ctx.fillStyle = '#0b1722';
+				ctx.font = `700 ${isActive ? 9 : 8}px "JetBrains Mono", monospace`;
+				ctx.textAlign = 'center';
+				ctx.textBaseline = 'middle';
+				ctx.fillText(String(idx + 1), x, y + 0.5);
+				ctx.textAlign = 'start';
+				ctx.textBaseline = 'alphabetic';
+			});
+		}
+
 		function render(now: number) {
 			if (!ctx) return;
 			const elapsed = Math.max(0, now - startTime);
@@ -751,6 +858,7 @@
 			if (project.mapVariant === 'contours') drawContours(elapsed);
 			else if (project.mapVariant === 'route') drawRoute(elapsed);
 			else if (project.mapVariant === 'pins') drawPins(elapsed);
+			else if (project.mapVariant === 'hex') drawHex(elapsed);
 			else drawMatrix(elapsed);
 
 			if (!reducedMotion && isVisible && !document.hidden) {

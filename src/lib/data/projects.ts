@@ -18,12 +18,29 @@ export interface ProjectItem {
 	stack: string[];
 	url: string;
 	featured?: boolean;
-	mapVariant: 'contours' | 'route' | 'pins' | 'matrix' | 'grid' | 'cards';
+	mapVariant: 'contours' | 'route' | 'pins' | 'matrix' | 'grid' | 'cards' | 'hex';
 }
 
 export function getProjects(locale: Locale): ProjectItem[] {
 	const o = { locale };
 	return [
+		{
+			id: 'geomarketing',
+			title: m.proj_geo_title({}, o),
+			shortTitle: m.proj_geo_short({}, o),
+			domain: 'gis',
+			domainLabel: m.proj_geo_domain({}, o),
+			year: '2026',
+			scope: m.proj_geo_scope({}, o),
+			lat: 41.642,
+			lon: -0.927,
+			summary: m.proj_geo_summary({}, o),
+			deliverables: [m.proj_geo_d1({}, o), m.proj_geo_d2({}, o), m.proj_geo_d3({}, o)],
+			stack: ['Python', 'Leaflet', 'GitHub Actions', m.proj_geo_tag_spatial({}, o)],
+			url: 'https://jfolivarl.github.io/geomarketing/',
+			featured: true,
+			mapVariant: 'hex'
+		},
 		{
 			id: 'fedivalca-visor',
 			title: m.proj_fedivalca_title({}, o),

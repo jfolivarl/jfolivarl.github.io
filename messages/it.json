@@ -176,6 +176,18 @@
 	"proj_engb1_d2": "18 moduli strutturati di pratica con verifica immediata",
 	"proj_engb1_d3": "Indice interattivo di 100 verbi con supporto visivo e audio",
 
+	"proj_geo_title": "Geomarketing · Agenzie di viaggio a Saragozza",
+	"proj_geo_short": "Geomarketing",
+	"proj_geo_domain": "Analisi spaziale",
+	"proj_geo_scope": "Saragozza · 198 esagoni · 107 agenzie · 7 fonti ufficiali",
+	"proj_geo_summary": "Studio di localizzazione con visualizzatore cartografico proprio: domanda di viaggi su una griglia esagonale ricavata da popolazione e reddito per sezione di censimento, concorrenza geocodificata e modelli di massima copertura e di Huff per decidere dove aprire e cosa vendere in ogni quartiere.",
+	"proj_geo_d1": "Flusso di dati automatico e mensile su GitHub Actions: anagrafe, reddito INE, registro delle agenzie geocodificato con CartoCiudad, OpenStreetMap e rete stradale",
+	"proj_geo_d2": "Modelli spaziali nel browser: segmentazione k-means, hot spot Getis-Ord Gi*, massima copertura e Huff per prodotto con tempi a piedi e in trasporto pubblico",
+	"proj_geo_d3": "Visualizzatore Leaflet responsive con conclusione «Dove aprire?» per fatturato potenziale, relazione a schede e mappa concettuale della metodologia",
+	"proj_geo_tag_spatial": "Analisi spaziale",
+	"stage_geo_open": "Aprire qui",
+	"stage_geo_alt": "Alternativa",
+
 	"contact_title": "Contatti",
 	"contact_lead": "Aperto a opportunità e collaborazioni su piattaforme dati, cataloghi di metadati aperti, soluzioni GIS moderne e ingegneria web assistita da IA.",
 	"contact_copy_email": "Copia email",
