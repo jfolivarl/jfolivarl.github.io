@@ -185,8 +185,10 @@
 	"proj_geo_d2": "Modelli spaziali nel browser: segmentazione k-means, hot spot Getis-Ord Gi*, massima copertura e Huff per prodotto con tempi a piedi e in trasporto pubblico",
 	"proj_geo_d3": "Visualizzatore Leaflet responsive con conclusione «Dove aprire?» per fatturato potenziale, relazione a schede e mappa concettuale della metodologia",
 	"proj_geo_tag_spatial": "Analisi spaziale",
-	"stage_geo_open": "Aprire qui",
-	"stage_geo_alt": "Alternativa",
+	"stage_geo_pop": "Popolazione",
+	"stage_geo_income": "Reddito pro capite",
+	"stage_geo_comp": "Concorrenza · 107 agenzie",
+	"stage_geo_open": "Dove aprire",
 
 	"contact_title": "Contatti",
 	"contact_lead": "Aperto a opportunità e collaborazioni su piattaforme dati, cataloghi di metadati aperti, soluzioni GIS moderne e ingegneria web assistita da IA.",

@@ -185,8 +185,10 @@
 	"proj_geo_d2": "Spatial models in the browser: k-means segmentation, Getis-Ord Gi* hot spots, maximal covering and per-product Huff with walking and public transport times",
 	"proj_geo_d3": "Responsive Leaflet viewer with a “Where to open?” conclusion ranked by potential sales, card-based report and an interactive methodology map",
 	"proj_geo_tag_spatial": "Spatial analysis",
-	"stage_geo_open": "Open here",
-	"stage_geo_alt": "Alternative",
+	"stage_geo_pop": "Population",
+	"stage_geo_income": "Income per person",
+	"stage_geo_comp": "Competition · 107 agencies",
+	"stage_geo_open": "Where to open",
 
 	"contact_title": "Contact",
 	"contact_lead": "Open to roles and collaborations in data platforms, open metadata catalogs, modern GIS solutions, and AI-assisted web engineering.",
