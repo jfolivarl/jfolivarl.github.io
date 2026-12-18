@@ -108,7 +108,12 @@
 
 		<div class="inspector-col" aria-label={m.hero_inspector_aria({}, opts)}>
 			<div class="inspector-frame">
-				<div class="inspector-tabs" role="tablist" aria-label={m.hero_tabs_aria({}, opts)}>
+				<div
+					class="inspector-tabs"
+					role="tablist"
+					aria-label={m.hero_tabs_aria({}, opts)}
+					style="--tabs: {featuredProjects.length}"
+				>
 					{#each featuredProjects as proj, idx (proj.id)}
 						<button
 							type="button"
@@ -412,7 +417,7 @@
 
 	.inspector-tabs {
 		display: grid;
-		grid-template-columns: repeat(4, minmax(0, 1fr));
+		grid-template-columns: repeat(var(--tabs, 4), minmax(0, 1fr));
 		border-bottom: 1px solid var(--line-subtle);
 		background-color: var(--bg-panel);
 	}
@@ -581,6 +586,9 @@
 	@media (max-width: 640px) {
 		.inspector-tabs {
 			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+		.tab-btn:last-child:nth-child(odd) {
+			grid-column: 1 / -1;
 		}
 		.tab-btn {
 			border-bottom: 1px solid var(--line-subtle);
