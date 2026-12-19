@@ -36,7 +36,7 @@ export function getProjects(locale: Locale): ProjectItem[] {
 			lon: -0.927,
 			summary: m.proj_geo_summary({}, o),
 			deliverables: [m.proj_geo_d1({}, o), m.proj_geo_d2({}, o), m.proj_geo_d3({}, o)],
-			stack: ['Python', 'Leaflet', 'GitHub Actions', m.proj_geo_tag_spatial({}, o)],
+			stack: ['Python', 'Leaflet', 'Quarto', 'GitHub Actions', m.proj_geo_tag_spatial({}, o)],
 			url: 'https://jfolivarl.github.io/geomarketing/',
 			featured: true,
 			mapVariant: 'hex'

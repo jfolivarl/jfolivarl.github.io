@@ -183,7 +183,7 @@
 	"proj_geo_summary": "Visor cartográfico de geomarketing para decidir dónde abrir una agencia de viajes en Zaragoza, con demanda por teselas hexagonales, competencia geocodificada y memoria metodológica en fichas.",
 	"proj_geo_d1": "Teselas hexagonales de 0,53 km² con población, renta y viajeros por sección censal",
 	"proj_geo_d2": "Modelos de máxima cobertura y de Huff para elegir ubicación por facturación potencial",
-	"proj_geo_d3": "Datos oficiales actualizados cada mes de forma automática con GitHub Actions",
+	"proj_geo_d3": "Artículo con análisis de sensibilidad y datos oficiales que se renuevan solos cada mes",
 	"proj_geo_tag_spatial": "Análisis espacial",
 	"stage_geo_pop": "Población",
 	"stage_geo_income": "Renta por persona",

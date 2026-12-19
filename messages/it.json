@@ -183,7 +183,7 @@
 	"proj_geo_summary": "Visualizzatore cartografico di geomarketing per decidere dove aprire un'agenzia di viaggi a Saragozza, con domanda su griglia esagonale, concorrenza geocodificata e relazione metodologica a schede.",
 	"proj_geo_d1": "Esagoni da 0,53 km² con popolazione, reddito e viaggiatori per sezione di censimento",
 	"proj_geo_d2": "Modelli di massima copertura e di Huff per scegliere la sede in base al fatturato potenziale",
-	"proj_geo_d3": "Dati ufficiali aggiornati ogni mese in automatico con GitHub Actions",
+	"proj_geo_d3": "Articolo con analisi di sensibilità e dati ufficiali aggiornati in automatico ogni mese",
 	"proj_geo_tag_spatial": "Analisi spaziale",
 	"stage_geo_pop": "Popolazione",
 	"stage_geo_income": "Reddito pro capite",
