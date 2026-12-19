@@ -183,7 +183,7 @@
 	"proj_geo_summary": "Geomarketing map viewer to decide where to open a travel agency in Zaragoza, with demand on a hexagonal grid, geocoded competitors and a methodology report in cards.",
 	"proj_geo_d1": "0.53 km² hexagons with population, income and travellers by census tract",
 	"proj_geo_d2": "Maximal covering and Huff models to choose a location by potential sales",
-	"proj_geo_d3": "Official data refreshed automatically every month with GitHub Actions",
+	"proj_geo_d3": "Paper with sensitivity analysis and official data refreshed automatically every month",
 	"proj_geo_tag_spatial": "Spatial analysis",
 	"stage_geo_pop": "Population",
 	"stage_geo_income": "Income per person",
